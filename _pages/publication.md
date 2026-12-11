@@ -4,15 +4,22 @@ permalink: /publications/
 ---
 
 ## Peer-reviewed publications
-1. B. Bengtsson, M. Prince, A. Montenegro, **M. Tomasini** (accepted), _Testing the digital reconstruction of the Varpelev Boat using predicted boat performance data and agent-based simulations_, in M. Ravn and O. T. Kastholm, _Ships and Boats of the North - Volume 10: The Varpelev Boat_, The Vikings Ship Museum, Roskilde.
-1. B. Bengtsson, J. Ling, A. Montenegro, **M. Tomasini** (accepted), _Exploring the western maritime trade route: how Great Orme copper (and Cornish tin) made it into Scandinavia c.1700–1400 BC_, in J. Koch, M. Fauvelle, B. Cunliffe, and J. Ling, _Moving Metals by Sea: Great Orme and the Bronze Age World_, Oxbow Books
-1. J. Westin, C. Lindhé, D. Brodén, G. Almevik, **M. Tomasini**, (2025) *DigiCURE: Building a Digital Humanities Infrastructure for Preserving and Studying At-risk Cultural Heritage*, Proceedings of the second HumInfra Conference (HiC 2025), 115--121, [PDF of the proceedings](https://www.huminfra.se/resources/humevents/hic-2025_proceedings.pdf)
+
+### Journals
+
+1. B. Bengtsson, A. Burlot, B. Bengtsson, **M. Tomasini**, P. Guillonnet, F. Vény (in press) *Methods for determining seafaring capabilities of ancient boats; evaluating prehistoric and historic type logboats and ‘hide’ boats*, International Journal of Nautical Archaeology.
 1. J. Rieder, M. Jahnke, ..., **M. Tomasini**, F. A. M. Volckaert, (2025) *Seascape genomics: assisting marine biodiversity management by combining genetic knowledge with environmental and ecological information*, Marine Policy, 182. [published in [Marine Policy](https://www.sciencedirect.com/science/article/pii/S0308597X25002830)]
 1. B. Bengtsson, A. Montenegro, A. Green, **M. Tomasini**, M. Prince, V. Wåhlstrand Skärström, K. I. Austvoll, J. Ling, C. Lindhé (2025), *Seafaring and navigation in the Nordic Bronze Age: The application of an ocean voyage tool and boat performance data for comparing direct open water crossings with sheltered coastal routes*, PLOS One, [10.1371/journal.pone.0320791](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0320791).
-1. J. Westin, T. Bridge, **M. Tomasini** (2024), *From the Arctics to Antarctica - A multimodal visualisation of data*, Proceedings of the Huminfra Conference (HiC 2024). [published in the [Proceedings of the Huminfra Conference 2024](https://ecp.ep.liu.se/index.php/hic/article/view/902/810)]
 1. **M. Tomasini**, S. Peischl (2022), *The role of spatial structure in multi-deme models of evolutionary rescue*, Journal of Evolutionary Biology, 35(7), 986-1001. [pdf on [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.10.29.360842v2.full.pdf) / published in [Journal of Evolutionary Biology](https://onlinelibrary.wiley.com/doi/epdf/10.1111/jeb.14018)]
 1. **M. Tomasini**, S. Peischl (2020), *When does gene flow facilitate evolutionary rescue?*, Evolution, 74(8): 1640-1653. [pdf on [bioRxiv](https://www.biorxiv.org/content/10.1101/622142v6.full.pdf) / recommended by [PCI Evol Biol](https://doi.org/10.24072/pci.evolbiol.100098) / published on [Evolution](https://onlinelibrary.wiley.com/doi/10.1111/evo.14038)]
 1. **M. Tomasini**, S. Peischl (2018), *Establishment of locally adapted mutations under divergent selection*, Genetics, 209(3): 885-895. [pdf on [bioRxiv](https://www.biorxiv.org/content/biorxiv/early/2018/05/03/248013.full.pdf) / published in [Genetics](http://www.genetics.org/content/209/3/885)]
+
+### Book chapters and conference proceedings
+
+1. B. Bengtsson, M. Prince, A. Montenegro, **M. Tomasini** (accepted), _Testing the digital reconstruction of the Varpelev Boat using predicted boat performance data and agent-based simulations_, in M. Ravn and O. T. Kastholm, _Ships and Boats of the North - Volume 10: The Varpelev Boat_, The Vikings Ship Museum, Roskilde.
+1. B. Bengtsson, J. Ling, A. Montenegro, **M. Tomasini** (2026), _Exploring the western maritime trade route: how Great Orme copper (and Cornish tin) made it into Scandinavia c.1700–1400 BC_, in J. Koch, M. Fauvelle, B. Cunliffe, and J. Ling, _Moving Metals by Sea: Great Orme and the Bronze Age World_, Oxbow Books
+1. J. Westin, C. Lindhé, D. Brodén, G. Almevik, **M. Tomasini**, (2025) *DigiCURE: Building a Digital Humanities Infrastructure for Preserving and Studying At-risk Cultural Heritage*, Proceedings of the second HumInfra Conference (HiC 2025), 115--121, [PDF of the proceedings](https://www.huminfra.se/resources/humevents/hic-2025_proceedings.pdf)
+1. J. Westin, T. Bridge, **M. Tomasini** (2024), *From the Arctics to Antarctica - A multimodal visualisation of data*, Proceedings of the Huminfra Conference (HiC 2024). [published in the [Proceedings of the Huminfra Conference 2024](https://ecp.ep.liu.se/index.php/hic/article/view/902/810)]
 
 ## Software
 
