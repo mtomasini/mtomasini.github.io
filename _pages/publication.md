@@ -7,6 +7,7 @@ permalink: /publications/
 
 ### Journals
 
+1. N. Björk, M. Artursson, A. Green, **M. Tomasini**, T. Brorsson, M. Fauvelle (in press) *A political seascape in Neolithic Scandinavia: Community formation and terri oriality among maritime hunter-gatherers in eastern Sweden*, PLOS One.
 1. B. Bengtsson, A. Burlot, B. Bengtsson, **M. Tomasini**, P. Guillonnet, F. Vény (in press) *Methods for determining seafaring capabilities of ancient boats; evaluating prehistoric and historic type logboats and ‘hide’ boats*, International Journal of Nautical Archaeology.
 1. J. Rieder, M. Jahnke, ..., **M. Tomasini**, F. A. M. Volckaert, (2025) *Seascape genomics: assisting marine biodiversity management by combining genetic knowledge with environmental and ecological information*, Marine Policy, 182. [published in [Marine Policy](https://www.sciencedirect.com/science/article/pii/S0308597X25002830)]
 1. B. Bengtsson, A. Montenegro, A. Green, **M. Tomasini**, M. Prince, V. Wåhlstrand Skärström, K. I. Austvoll, J. Ling, C. Lindhé (2025), *Seafaring and navigation in the Nordic Bronze Age: The application of an ocean voyage tool and boat performance data for comparing direct open water crossings with sheltered coastal routes*, PLOS One, [10.1371/journal.pone.0320791](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0320791).
