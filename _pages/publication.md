@@ -35,5 +35,6 @@ Here is a list of the software and web-apps that are currently published either 
 
 Here you can find work that was submitted at some point but that has not found luck (yet?). 
 
+1. **M. Tomasini**, D. Alfter, A. Karimi, T. Pontara (under review) _Striking acoustic signals: quantifying low-frequency musical drones in conspiracy documentaries_, DHNB2027 Conference Proceedings, 2027
 1. M. Vander Linden, **M. Tomasini** (under review) _Simulating a (Bell Beaker) metapopulation: theoretical and methodological implications for analysing the archaeological record_, Proceedings of the 23rd Archéologie & Gobelets Conference, Vannes, 2026
 1. M. Eriksson\*, **M. Tomasini**\*, K. Johannesson, M. Rafajlović, *Shallow environmental gradients can cause range margins to form*, preprint. [pdf on [bioRxiv](https://www.biorxiv.org/content/10.1101/2022.03.19.484973v2.full.pdf)] -- \*equal authorship
