@@ -17,6 +17,7 @@ permalink: /publications/
 
 ### Book chapters and conference proceedings
 
+1. **M. Tomasini**, D. Alfter, A. Karimi, T. Pontara (accepted) _Striking acoustic signals: quantifying low-frequency musical drones in conspiracy documentaries_, DHNB2027 Conference Proceedings
 1. B. Bengtsson, M. Prince, A. Montenegro, **M. Tomasini** (accepted), _Testing the digital reconstruction of the Varpelev Boat using predicted boat performance data and agent-based simulations_, in M. Ravn and O. T. Kastholm, _Ships and Boats of the North - Volume 10: The Varpelev Boat_, The Vikings Ship Museum, Roskilde.
 1. B. Bengtsson, J. Ling, A. Montenegro, **M. Tomasini** (2026), _Exploring the western maritime trade route: how Great Orme copper (and Cornish tin) made it into Scandinavia c.1700–1400 BC_, in J. Koch, M. Fauvelle, B. Cunliffe, and J. Ling, _Moving Metals by Sea: Great Orme and the Bronze Age World_, Oxbow Books
 1. J. Westin, C. Lindhé, D. Brodén, G. Almevik, **M. Tomasini**, (2025) *DigiCURE: Building a Digital Humanities Infrastructure for Preserving and Studying At-risk Cultural Heritage*, Proceedings of the second HumInfra Conference (HiC 2025), 115--121, [PDF of the proceedings](https://www.huminfra.se/resources/humevents/hic-2025_proceedings.pdf)
@@ -35,7 +36,6 @@ Here is a list of the software and web-apps that are currently published either 
 
 Here you can find work that was submitted at some point but that has not found luck (yet?). 
 
-1. **M. Tomasini**, D. Alfter, A. Karimi, T. Pontara (under review) _Striking acoustic signals: quantifying low-frequency musical drones in conspiracy documentaries_, DHNB2027 Conference Proceedings, 2027
 1. M. Vander Linden, **M. Tomasini** (under review) _Simulating a (Bell Beaker) metapopulation: theoretical and methodological implications for analysing the archaeological record_, Proceedings of the 23rd Archéologie & Gobelets Conference, Vannes, 2026
 1. M. Eriksson\*, **M. Tomasini**\*, K. Johannesson, M. Rafajlović, *Shallow environmental gradients can cause range margins to form*, preprint. [pdf on [bioRxiv](https://www.biorxiv.org/content/10.1101/2022.03.19.484973v2.full.pdf)] -- \*equal authorship
 
@@ -43,5 +43,5 @@ Here you can find work that was submitted at some point but that has not found l
 
 Here you can find the grants that I received.
 
-1. **Marcus and Amalia Wallenberg Foundation project grant 2026**, SEK 3.7 million (~320'000 €) for the project "The Loss of Darkness: the onset of light pollution and its discourse in Sweden" (with J. Kärnfelt), 2027-2029
+1. **Marcus and Amalia Wallenberg Foundation project grant 2026**, SEK 3.7 million (~320'000 €) for the project "[The Loss of Darkness: the onset of light pollution and its discourse in Sweden](https://maw.wallenberg.org/en/project/development-light-pollution-and-its-discourse-sweden)" (with J. Kärnfelt), 2027-2029
 1. (_Refused_) **Bando Regione Toscana “Seal of Excellence – MSCA-PF 2025”**, 134'500€ for the project "Bundles of variation: interpreting transmission of material culture in the Neolithic of the Central and Western Mediterranean" (under N. Mazzucco), 2027–2028
